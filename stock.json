@@ -3,17 +3,18 @@
   "normal": [
     "Rocket",
     "Spin",
-    "Blade"
+    "Blade",
+    "Spring",
+    "Spike",
+    "Dark"
   ],
-  "normalAt": 1797816699625,
+  "normalAt": 1798060531050,
   "mirage": [
     "Rocket",
     "Spin",
-    "Blade",
-    "Smoke",
-    "Spike",
-    "Flame",
-    "Eagle"
+    "Spring",
+    "Dark",
+    "Diamond"
   ],
-  "mirageAt": 1797816699625
+  "mirageAt": 1798060531050
 }
